@@ -1,0 +1,11 @@
+Thumbs.db
+*.lnk
+.claude/
+
+# Secrets and private data: never publish
+*.key
+*.pem
+*.crt
+*.db
+*.env
+sdkconfig
