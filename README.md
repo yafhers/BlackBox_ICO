@@ -4,7 +4,7 @@
 
 ![MCU](https://img.shields.io/badge/ESP32--S3-c4102f?style=for-the-badge)
 ![Network](https://img.shields.io/badge/Ethernet_+_Wi--Fi-9f0d26?style=for-the-badge)
-![Security](https://img.shields.io/badge/Secure_element-7a0a1d?style=for-the-badge)
+![Security](https://img.shields.io/badge/ATECC608B-7a0a1d?style=for-the-badge)
 ![Cloud](https://img.shields.io/badge/AWS-5c0816?style=for-the-badge)
 ![Altium](https://img.shields.io/badge/Altium_Designer-3d0510?style=for-the-badge)
 
